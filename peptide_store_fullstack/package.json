@@ -1,0 +1,20 @@
+{
+  "name": "peptide_store_fullstack",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "@supabase/supabase-js": "latest",
+    "stripe": "latest",
+    "framer-motion": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/forms": "latest"
+  }
+}
